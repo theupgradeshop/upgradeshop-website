@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: November 23, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 1, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
               1. Who We Are
             </h2>
             <p className="leading-relaxed mb-4">
-              The Upgrade Shop (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is a done-for-you digital team for small businesses. We build and run a business&rsquo;s website, CRM, email, WhatsApp, online store, courses, funnels and other digital tools for the owner. A real person, the digital manager, looks after every package, and each account has its own AI assistant that works alongside them. We are registered in Israel under company registration number 300330123, with registered address at Har Hatzofim 11, Holon, Israel.
+              The Upgrade Shop (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is a done-for-you digital team for small businesses. We build and run a business&rsquo;s website, CRM, email, WhatsApp, online store, courses, funnels and other digital tools for the owner. A real person, the digital manager, looks after every plan, and each account has its own AI assistant that works alongside them. We are registered in Israel under company registration number 300330123, with registered address at Har Hatzofim 11, Holon, Israel.
             </p>
             <p className="leading-relaxed">
               Customers use our service through the dashboard at <strong>app.upgradeshop.ai</strong>. This policy also covers our public website at <strong>upgradeshop.ai</strong>, including the waitlist form, the contact form and the chat with Max, our own AI assistant on that website. The terms that govern the service are in our <a href="/terms-of-use" className="underline">Terms of Use</a>.
@@ -109,7 +109,7 @@ export default function PrivacyPage() {
               Our online reseller Paddle.com handles subscription billing (see Section 7). We do not store full card numbers on our servers. We retain:
             </p>
             <ul className="list-disc list-inside mb-4 space-y-1 ml-2">
-              <li>Subscription package, tier, billing period, and payment status</li>
+              <li>Subscription plan, modules, billing period, and payment status</li>
               <li>Invoice history and transaction references</li>
               <li>Billing address and tax details if provided</li>
             </ul>
@@ -282,7 +282,7 @@ export default function PrivacyPage() {
             <ul className="list-disc list-inside mb-4 space-y-1 ml-2">
               <li>A tokenised customer reference from the provider (no raw card data on our servers)</li>
               <li>Transaction IDs, amounts, dates, and statuses</li>
-              <li>Package, tier, billing period, and renewal dates</li>
+              <li>Plan, modules, billing period, and renewal dates</li>
               <li>Invoices issued to your business</li>
             </ul>
             <p className="leading-relaxed mb-4">
@@ -319,7 +319,7 @@ export default function PrivacyPage() {
               9. Who Can Access Your Data: Our People
             </h2>
             <p className="leading-relaxed mb-4">
-              We are a managed service, so people work inside customer accounts. Depending on the package and tier, that includes your digital manager and our design and marketing experts, when they review work on your account, and other members of our team where needed. They may be our employees or independent contractors, and they may be in different countries.
+              We are a managed service, so people work inside customer accounts. Depending on your plan, that includes your digital manager and our design and marketing experts, when they review work on your account, and other members of our team where needed. They may be our employees or independent contractors, and they may be in different countries.
             </p>
             <p className="leading-relaxed">
               They can see and use the contacts, conversations, content and settings of an account only as far as they need to in order to do the work for that customer, and they are required to keep it confidential. Spending your advertising budget and work that we quote for need your approval first. We do not allow anyone to use account data for any other purpose.
@@ -388,10 +388,10 @@ export default function PrivacyPage() {
             </ul>
 
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
-              10.6 Digital Courses
+              10.6 Courses
             </h3>
             <p className="leading-relaxed mb-3">
-              If you run digital courses through our service, we process data about your enrolled students on your behalf:
+              If you run courses through our service, we process data about your enrolled students on your behalf:
             </p>
             <ul className="list-disc list-inside mb-4 space-y-1 ml-2">
               <li>Student names and email addresses</li>

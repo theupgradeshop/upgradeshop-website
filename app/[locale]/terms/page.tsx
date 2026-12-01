@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms of Use | The Upgrade Shop",
   description:
-    "Terms of Use for The Upgrade Shop. Understand your rights and responsibilities, packages and billing, refunds and cancellation, your AI assistant, our managed service, and how you leave with your data, domain and website.",
+    "Terms of Use for The Upgrade Shop. Understand your rights and responsibilities, plans, modules and billing, refunds and cancellation, your AI assistant, our managed service, and how you leave with your data, domain and website.",
   alternates: {
     canonical: "https://upgradeshop.ai/terms-of-use",
   },
@@ -33,7 +33,7 @@ export default function TermsPage() {
           Terms of Use
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: November 18, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 1, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -46,7 +46,7 @@ export default function TermsPage() {
               Welcome to The Upgrade Shop. These Terms of Use (&ldquo;Terms&rdquo;) are a legally binding agreement between you (&ldquo;Customer,&rdquo; &ldquo;you,&rdquo; or &ldquo;your&rdquo;) and The Upgrade Shop (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), a business registered in Israel under company registration number 300330123, with registered address at Har Hatzofim 11, Holon, Israel.
             </p>
             <p className="leading-relaxed mb-4">
-              These Terms cover the use of our website at <strong>upgradeshop.ai</strong>, the assistant on that website, our waitlist, and every account, subscription and service we provide, including the dashboard at <strong>app.upgradeshop.ai</strong>. By creating an account, subscribing to any package or module, joining the waitlist, or using any of these, you confirm that you have read, understood, and agree to be bound by these Terms and our <a href="/privacy-policy" className="underline">Privacy Policy</a>.
+              These Terms cover the use of our website at <strong>upgradeshop.ai</strong>, the assistant on that website, our waitlist, and every account, subscription and service we provide, including the dashboard at <strong>app.upgradeshop.ai</strong>. By creating an account, subscribing to any plan or module, joining the waitlist, or using any of these, you confirm that you have read, understood, and agree to be bound by these Terms and our <a href="/privacy-policy" className="underline">Privacy Policy</a>.
             </p>
             <p className="leading-relaxed">
               Our services are for businesses. By accepting, you confirm that you are acting for a business, and that if you accept on behalf of a company or other legal entity, you have the authority to bind that entity. If you do not have that authority, or do not agree to these Terms, do not use our services.
@@ -59,10 +59,10 @@ export default function TermsPage() {
               2. What We Provide
             </h2>
             <p className="leading-relaxed mb-4">
-              The Upgrade Shop is a done-for-you digital team for small businesses. We build, run and keep upgrading the digital side of your business for you: your website, CRM, email, WhatsApp messaging, social media, online store, digital courses, funnels, marketing, and more. A digital manager runs your account with every package and works with your own AI assistant, our design and marketing experts review the bigger work, and everything is available through a single dashboard. If you need something we do not have yet, we can build it (see Section 14).
+              The Upgrade Shop is a done-for-you digital team for small businesses. We build, run and keep upgrading the digital side of your business for you: your website, CRM, email, WhatsApp messaging, social media, online store, courses, funnels, marketing, and more. A digital manager runs your account with every plan and works with your own AI assistant, our design and marketing experts review the bigger work, and everything is available through a single dashboard. If you need something we do not have yet, we can build it (see Section 14).
             </p>
             <p className="leading-relaxed mb-4">
-              The services (together, the &ldquo;Service&rdquo; or the &ldquo;Platform&rdquo;) are made up of the modules, team support and features that your package or module subscription includes. Modules include, for example:
+              The services (together, the &ldquo;Service&rdquo; or the &ldquo;Platform&rdquo;) are made up of the modules, team support and features that your plan and modules include. Modules include, for example:
             </p>
             <ul className="list-disc list-inside space-y-1 mb-4 ml-2">
               <li>
@@ -87,7 +87,7 @@ export default function TermsPage() {
                 Online store: products, orders, subscriptions, and payments
               </li>
               <li>
-                Digital courses and a Learning Hub community
+                Courses and a Learning Hub community
               </li>
               <li>
                 Funnels and conversion pages
@@ -106,7 +106,7 @@ export default function TermsPage() {
               </li>
             </ul>
             <p className="leading-relaxed">
-              This list is not fixed. Which modules you have depends on what you subscribe to. We keep improving the Service, and we may add, change, or retire features, modules and integrations. If we retire a module you pay for, we will give you at least 30 days&rsquo; notice by email, stop charging you for it from the day it is withdrawn, and keep your data in that module available to you under Section 26.
+              This list is not fixed. Which modules you have depends on the plan and modules you subscribe to. We keep improving the Service, and we may add, change, or retire features, modules and integrations. If we retire a module you pay for, we will give you at least 30 days&rsquo; notice by email, stop charging you for it from the day it is withdrawn, and keep your data in that module available to you under Section 26.
             </p>
           </section>
 
@@ -137,52 +137,52 @@ export default function TermsPage() {
               3.4 Team Members
             </h3>
             <p className="leading-relaxed">
-              Packages do not charge per user, so you can add the members of your own team to your account at no extra cost. The standalone CRM module is priced per user, as shown on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>. Team members must belong to your business, and you are responsible for what they do on your account.
+              Plans do not charge per user, so you can add the members of your own team to your account at no extra cost. The standalone CRM module is priced per user, as shown on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>. Team members must belong to your business, and you are responsible for what they do on your account.
             </p>
           </section>
 
           {/* 4 */}
           <section>
             <h2 className="font-display text-2xl font-bold text-foreground mb-4">
-              4. Packages, Tiers, and Single Modules
+              4. Plans and Modules
             </h2>
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
-              4.1 Packages
+              4.1 Plans and Modules
             </h3>
             <p className="leading-relaxed mb-4">
-              We sell the Service as packages built for a type of business, and as single modules. The packages are named on our website and <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and we may add or retire packages over time. Every package includes the modules listed for it, your own AI assistant, and a digital manager.
+              We sell the Service as a plan and the modules you add to it. The plans and modules are named on our website and <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and we may add or retire plans and modules over time. Every plan includes your own AI assistant and a digital manager. A module costs the same on every plan, and Full Team includes every module.
             </p>
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
-              4.2 Tiers
+              4.2 The Three Plans
             </h3>
             <p className="leading-relaxed mb-4">
-              Each package comes in three tiers, in this order: Managed, Growth Partner, and Full Team. The tiers differ by who does the work on your account, not by how often someone looks at it:
+              There are three plans, in this order: Managed, Handled, and Full Team. The plans differ by who does the work on your account, not by how often someone looks at it:
             </p>
             <ul className="list-disc list-inside space-y-2 mb-4 ml-2">
               <li>
                 <strong>Managed.</strong> Your digital manager makes sure everything works, helps improve your AI assistant, suggests improvements, and answers your requests. No person does the day-to-day work: you and your AI assistant do.
               </li>
               <li>
-                <strong>Growth Partner.</strong> Your digital manager does the work (for example workflows, follow-ups, pages, emails, campaigns, and fixes), following your approval preferences. Our design and marketing experts review bigger work. You set priorities and approve.
+                <strong>Handled.</strong> Your digital manager does the work (for example workflows, follow-ups, pages, emails, campaigns, and fixes), following your approval preferences. Our design and marketing experts review bigger work. You set priorities and approve.
               </li>
               <li>
                 <strong>Full Team.</strong> Your digital manager works on your account every day. Our design and marketing experts hold a monthly strategy meeting with them and advise. Paid ads are run on your own ad budget. The Marketing module is included. You approve the direction.
               </li>
             </ul>
             <p className="leading-relaxed mb-4">
-              Design work beyond what your tier includes is quoted first, as described in Section 5. A human video editor is an optional add-on at every tier. The Marketing module is an add-on at Managed and Growth Partner. What each tier and package includes and what it costs is set out on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and that page is part of these Terms for that purpose.
+              Design work beyond what your plan includes is quoted first, as described in Section 5. A human video editor is an optional add-on at every plan. The Marketing module is an add-on at Managed and Handled. What each plan and module includes and what it costs is set out on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and that page is part of these Terms for that purpose.
             </p>
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
               4.3 Digital Manager
             </h3>
             <p className="leading-relaxed mb-4">
-              A digital manager comes with every package, at every tier, and is the same person throughout. We do not promise any exclusivity, or any particular number of accounts that a person looks after.
+              A digital manager comes with every plan and is the same person throughout. We do not promise any exclusivity, or any particular number of accounts that a person looks after.
             </p>
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
-              4.4 Single Modules
+              4.4 Modules Without a Plan
             </h3>
             <p className="leading-relaxed">
-              A module bought on its own, outside a package, comes with the AI assistant and normal support (Section 15). It does not come with a digital manager.
+              Modules are bought with a plan. Once we fully launch, you will also be able to buy modules without a plan. A module bought without a plan comes with the AI assistant and normal support (Section 15), and with far fewer Action Points than a plan includes. It does not come with a digital manager.
             </p>
           </section>
 
@@ -192,10 +192,10 @@ export default function TermsPage() {
               5. Action Points
             </h2>
             <p className="leading-relaxed mb-4">
-              Action Points (&ldquo;AP&rdquo;) measure the work done on your behalf that is not covered by your subscription: the AI assistant&rsquo;s work, third-party compute (such as transcription, translation, and AI processing), and human requests that we quote. The proactive work your digital manager does for your tier is covered by your subscription and is not counted in AP.
+              Action Points (&ldquo;AP&rdquo;) measure the work done on your behalf that is not covered by your subscription: the AI assistant&rsquo;s work, third-party compute (such as transcription, translation, and AI processing), and human requests that we quote. The proactive work your digital manager does for your plan is covered by your subscription and is not counted in AP.
             </p>
             <p className="leading-relaxed mb-4">
-              Each package and module includes an AP allowance for each billing period. Top-up packs can be bought, and they add to the same single pool for your account. Allowances, pack sizes and rates are shown on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>.
+              Each plan and module includes an AP allowance for each billing period. Top-up packs can be bought, and they add to the same single pool for your account. Allowances, pack sizes and rates are shown on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>.
             </p>
             <p className="leading-relaxed mb-4">
               Unused AP does not roll over to the next billing period. We may, at our own discretion, grant extra AP as a goodwill gesture.
@@ -249,7 +249,7 @@ export default function TermsPage() {
                 <strong>First payment.</strong> You can ask for a refund of your first subscription payment (a month or a year, depending on your billing) within 14 days of the first charge, through your digital manager, our support, or Paddle at paddle.net. A refund closes the account.
               </li>
               <li>
-                <strong>Email sends you have used.</strong> If you are on a CRM + Email Marketing plan or bought an email pack, a refund is not available for email sends you have already used, except where the law gives you a right to a refund. This does not affect the refund of a package&rsquo;s first payment described above.
+                <strong>Email sends and Action Points you have used.</strong> If you are on a CRM + Email Marketing plan or bought an email pack, a refund is not available for email sends you have already used. A refund is also not available for Action Points you have already used. In both cases the exception is where the law gives you a right to a refund. This does not affect the refund of a plan&rsquo;s first payment described above.
               </li>
               <li>
                 <strong>After 14 days.</strong> Cancelling takes effect at the end of the billing period you have already paid for, and you keep the service until then. We do not give partial refunds for the rest of a period, unless the law requires it.
@@ -262,7 +262,7 @@ export default function TermsPage() {
               You keep the price you joined at for as long as you stay subscribed. A price change applies to new customers only and does not change your price.
             </p>
             <p className="leading-relaxed mb-4">
-              If you move to another package or tier, the new package or tier is charged at its price at the time of the change. A Founder Price carries over to the new package or tier (see Section 8).
+              If you move to another plan, or add or remove a module, the new plan or module is charged at its price at the time of the change. A Founder Price carries over to the new plan or module (see Section 8).
             </p>
             <p className="leading-relaxed">
               Usage and top-up rates (Action Point packs and overage, email packs, and video packs) are not part of the price you joined at. We can change them by giving you at least 30 days&rsquo; notice by email. If you do not agree to the change, you can cancel before it takes effect.
@@ -301,7 +301,7 @@ export default function TermsPage() {
                 Email sends beyond your allowance, which can be bought as email packs or charged at the rate shown on our pricing page.
               </li>
               <li>
-                Digital Courses video usage beyond your allowance, which can be bought as video packs, and transcription and dubbing, which are charged by use.
+                Courses video usage beyond your allowance, which can be bought as video packs, and transcription and dubbing, which are charged by use.
               </li>
               <li>
                 Optional add-ons from our Shop, and human work that we quote and you approve.
@@ -370,7 +370,7 @@ export default function TermsPage() {
               12. Digital Managers and Our Experts
             </h2>
             <p className="leading-relaxed mb-4">
-              Your digital manager, our design and marketing experts when they review work on your account, and other members of our team where needed, act on your account under your authority and on your instructions. They may be our employees or independent contractors, and all of them are bound by confidentiality. What each tier&rsquo;s people do is described in Section 4.2.
+              Your digital manager, our design and marketing experts when they review work on your account, and other members of our team where needed, act on your account under your authority and on your instructions. They may be our employees or independent contractors, and all of them are bound by confidentiality. What each plan&rsquo;s people do is described in Section 4.2.
             </p>
             <p className="leading-relaxed mb-4">
               You understand and agree that:
@@ -389,7 +389,7 @@ export default function TermsPage() {
                 Work done at your instruction is your responsibility. We are not liable for outcomes resulting from incorrect or incomplete instructions.
               </li>
               <li>
-                Design work beyond what your tier includes is quoted in AP first.
+                Design work beyond what your plan includes is quoted in AP first.
               </li>
             </ul>
           </section>
