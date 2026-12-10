@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: December 1, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 10, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -265,9 +265,15 @@ export default function PrivacyPage() {
               <li><strong>Google Drive, Docs and Sheets:</strong> read-only access to the files and spreadsheets you choose to use with the service.</li>
               <li><strong>Google Calendar:</strong> reading your calendar and creating or changing events on it.</li>
               <li><strong>Google Contacts:</strong> read-only access to your contacts, so that you can import them.</li>
+              <li><strong>Google Ads (keyword planning):</strong> monthly search numbers for the searches shown in your SEO module. We read these with The Upgrade Shop&rsquo;s own Google Ads account; this is not a connection you make, and we have no access to your own Google Ads account or ads.</li>
             </ul>
             <p className="leading-relaxed">
               Analytics and Search Console data is fetched from Google every day and stored in our database as daily summaries (for Analytics) and as search performance rows (for Search Console), so that your Analytics module can show trends over time. It stays there while the integration is connected and is deleted with the rest of your account data under Section 13, or sooner if you ask us. We use data we receive from Google only to provide the features you connected it for. We do not sell it, and we do not use it for advertising. You can disconnect any Google integration at any time from your dashboard settings.
+            </p>
+            <p className="leading-relaxed mt-4">
+              The Upgrade Shop&rsquo;s use and transfer to any other app of information received from Google APIs will adhere to the{" "}
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" className="underline" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+              In practice: we use Google user data only to provide and improve the features you connected it for, we do not transfer it to others except as needed to provide those features, to comply with the law, or as part of a merger or sale with notice to you, we never use it for advertising, and no person at The Upgrade Shop reads it unless you ask us to, it is needed for security or the law, or it has been aggregated and anonymised for running the service.
             </p>
           </section>
 
