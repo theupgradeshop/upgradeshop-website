@@ -33,7 +33,7 @@ export default function TermsPage() {
           Terms of Use
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: December 1, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 15, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -81,13 +81,13 @@ export default function TermsPage() {
                 Social media management, including Facebook and Instagram integrations
               </li>
               <li>
-                The Marketing module: guided paid ad campaigns, a creative studio, and attribution
+                Ads: guided paid ad campaigns, and reporting on what they brought in
               </li>
               <li>
                 Online store: products, orders, subscriptions, and payments
               </li>
               <li>
-                Courses and a Learning Hub community
+                Courses, and an online Community for your members
               </li>
               <li>
                 Funnels and conversion pages
@@ -166,11 +166,11 @@ export default function TermsPage() {
                 <strong>Handled.</strong> Your digital manager does the work (for example workflows, follow-ups, pages, emails, campaigns, and fixes), following your approval preferences. Our design and marketing experts review bigger work. You set priorities and approve.
               </li>
               <li>
-                <strong>Full Team.</strong> Your digital manager works on your account every day. Our design and marketing experts hold a monthly strategy meeting with them and advise. Paid ads are run on your own ad budget. The Marketing module is included. You approve the direction.
+                <strong>Full Team.</strong> Your digital manager works on your account every day. Our design and marketing experts hold a monthly strategy meeting with them and advise. Paid ads are run on your own ad budget. Every module is included. You approve the direction.
               </li>
             </ul>
             <p className="leading-relaxed mb-4">
-              Design work beyond what your plan includes is quoted first, as described in Section 5. A human video editor is an optional add-on at every plan. The Marketing module is an add-on at Managed and Handled. What each plan and module includes and what it costs is set out on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and that page is part of these Terms for that purpose.
+              Design work beyond what your plan includes is quoted first, as described in Section 5. A human video editor is an optional add-on at every plan. Ads is included in every plan; the ad spend itself is always paid by you to the ad platforms. What each plan and module includes and what it costs is set out on our <a href="https://upgradeshop.ai/pricing" className="underline">pricing page</a>, and that page is part of these Terms for that purpose.
             </p>
             <h3 className="font-display text-xl font-semibold text-foreground mb-3">
               4.3 Digital Manager
@@ -220,7 +220,7 @@ export default function TermsPage() {
               You can choose monthly or annual billing. Subscriptions are billed in advance for each billing period (a month or a year) until you cancel, and each payment covers the period it pays for. The setup fee is a one-time charge. You authorize us to charge your payment method on a recurring basis until you cancel. There is no commitment beyond the billing period you choose.
             </p>
             <p className="leading-relaxed mb-4">
-              Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders: it sells the service to you on our behalf, takes your payment, and collects and accounts for any tax on the sale. Paddle&rsquo;s buyer terms also apply to your payment. Accounts that started before we moved to Paddle may keep being billed by us through our previous payment provider until they move.
+              We sell the service to you directly. Your payment is taken through our payment provider, SUMIT, and the card company it works with, whether you pay from Israel or from abroad. If we later sell through an online reseller that acts as the Merchant of Record, we will tell you before your billing moves to it.
             </p>
             <p className="leading-relaxed">
               If a payment fails, we will tell you and try again. If a payment is still unpaid 14 days after it was due, we may pause the service (the team&rsquo;s work, your AI assistant, and sending) until it is paid. While the service is paused, your data stays safe and the exit package in Section 26 stays available to you.
@@ -246,10 +246,10 @@ export default function TermsPage() {
                 <strong>Setup fee.</strong> You can ask for a refund of the setup fee within 14 days of paying it, as long as design work on your account has not started yet. Once design work has started, the setup fee is not refunded, because that work is being done for you.
               </li>
               <li>
-                <strong>First payment.</strong> You can ask for a refund of your first subscription payment (a month or a year, depending on your billing) within 14 days of the first charge, through your digital manager, our support, or Paddle at paddle.net. A refund closes the account.
+                <strong>First payment.</strong> You can ask for a refund of your first subscription payment (a month or a year, depending on your billing) within 14 days of the first charge, through your digital manager or our support. A refund closes the account.
               </li>
               <li>
-                <strong>Email sends and Action Points you have used.</strong> If you are on a CRM + Email Marketing plan or bought an email pack, a refund is not available for email sends you have already used. A refund is also not available for Action Points you have already used. In both cases the exception is where the law gives you a right to a refund. This does not affect the refund of a plan&rsquo;s first payment described above.
+                <strong>Email sends and Action Points you have used.</strong> If you are on an Email Marketing plan or bought an email pack, a refund is not available for email sends you have already used. A refund is also not available for Action Points you have already used. In both cases the exception is where the law gives you a right to a refund. This does not affect the refund of a plan&rsquo;s first payment described above.
               </li>
               <li>
                 <strong>After 14 days.</strong> Cancelling takes effect at the end of the billing period you have already paid for, and you keep the service until then. We do not give partial refunds for the rest of a period, unless the law requires it.
@@ -275,7 +275,7 @@ export default function TermsPage() {
               8. Founder Price and the Waitlist
             </h2>
             <p className="leading-relaxed mb-4">
-              Anyone can join the waitlist, and there is no limit on how many people do. Every waitlist member hears from us when we open. Before we open to everyone, we invite some waitlist members, by email, to subscribe early as founders. There are 50 founder spots. They go to the first 50 businesses that subscribe from an invitation, and once 50 have subscribed, the Founder Price is no longer offered. A founder gets the Founder Price: 20% off the subscription price, monthly or annual, and 20% off the setup fee. It lasts for as long as you stay subscribed. A price change never touches it, and nothing ends it except cancelling. If you cancel and come back later, you pay the current full price. Joining the waitlist does not by itself give you the Founder Price or an invitation.
+              Anyone can join the waitlist, and there is no limit on how many people do. Every waitlist member hears from us when we open. Before we open to everyone, we invite some waitlist members, by email, to subscribe early as founders. There are 50 founder spots. They go to the first 50 businesses that subscribe from an invitation, and once 50 have subscribed, the Founder Price is no longer offered. A founder gets the Founder Price: 20% off the subscription price, monthly or annual, for your plan, every module and every other monthly subscription on your account, and a lower base setup fee than the standard one, as shown on our pricing page or in your invitation. One-time packs (Action Points, email, and video) are not discounted. It lasts for as long as you stay subscribed. A price change never touches it, and nothing ends it except cancelling. If you cancel and come back later, you pay the current full price. Joining the waitlist does not by itself give you the Founder Price or an invitation.
             </p>
             <p className="leading-relaxed">
               When you join the waitlist, you give us your name, email address, and WhatsApp number. We use them to tell you about the launch and, if you are invited, the Founder Price, as described in our <a href="/privacy-policy" className="underline">Privacy Policy</a>. You can ask us to stop at any time. Joining the waitlist does not oblige you to buy anything, and it does not guarantee a place or a date.

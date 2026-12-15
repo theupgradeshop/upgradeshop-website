@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: December 10, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 15, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
               3.2 Billing and payment data
             </h3>
             <p className="leading-relaxed mb-3">
-              Our online reseller Paddle.com handles subscription billing (see Section 7). We do not store full card numbers on our servers. We retain:
+              Our payment provider, SUMIT, handles subscription payments (see Section 7). We do not store full card numbers on our servers. We retain:
             </p>
             <ul className="list-disc list-inside mb-4 space-y-1 ml-2">
               <li>Subscription plan, modules, billing period, and payment status</li>
@@ -189,7 +189,7 @@ export default function PrivacyPage() {
               <li>To show Facebook reviews and recommendations in your dashboard and optionally on your public website</li>
               <li>To execute comment auto-reply and DM automations you configure</li>
               <li>To surface inbound messages in your shared inbox so your team can respond</li>
-              <li>To display ad campaign performance, spend, leads, and ROI in your Marketing module</li>
+              <li>To display ad campaign performance, spend, leads, and ROI in the Ads module</li>
               <li>To allow you, or your digital manager with your approval, to pause, resume, or adjust ad campaign budgets</li>
               <li>To pull Lead Ads form submissions into your CRM automatically</li>
               <li>To publish images, reels, and carousels to your connected Instagram account at your direction</li>
@@ -283,7 +283,7 @@ export default function PrivacyPage() {
               7. Payment and Billing Data
             </h2>
             <p className="leading-relaxed mb-4">
-              Prices are in US dollars. Subscriptions are sold through our online reseller Paddle.com, which is the Merchant of Record for all our orders. Paddle receives the details it needs to take your payment, handle tax and prevent fraud, and uses them under its own privacy notice. Accounts that started before we moved to Paddle may still be billed through our previous payment provider, SUMIT, until they move. We receive and store only:
+              Prices are in US dollars. We sell subscriptions to you directly and take payment through our payment provider, SUMIT, and the card company it works with, for customers in Israel and abroad. They receive the details they need to take your payment and prevent fraud. We receive and store only:
             </p>
             <ul className="list-disc list-inside mb-4 space-y-1 ml-2">
               <li>A tokenised customer reference from the provider (no raw card data on our servers)</li>
@@ -483,8 +483,7 @@ export default function PrivacyPage() {
                   <tr><td className="py-2 pr-4">Bunny.net</td><td className="py-2 pr-4">Course video hosting and delivery</td><td className="py-2">Slovenia (EU), global network</td></tr>
                   <tr><td className="py-2 pr-4">Gumlet</td><td className="py-2 pr-4">Course video hosting (existing courses)</td><td className="py-2">India</td></tr>
                   <tr><td className="py-2 pr-4">ElevenLabs</td><td className="py-2 pr-4">AI dubbing of course videos</td><td className="py-2">United States</td></tr>
-                  <tr><td className="py-2 pr-4">Paddle.com Market Limited</td><td className="py-2 pr-4">Reseller and Merchant of Record for our subscriptions: payments, tax and fraud prevention (Paddle acts under its own privacy notice)</td><td className="py-2">United Kingdom</td></tr>
-                  <tr><td className="py-2 pr-4">SUMIT</td><td className="py-2 pr-4">Payment processing for accounts billed before our move to Paddle</td><td className="py-2">Israel</td></tr>
+                  <tr><td className="py-2 pr-4">SUMIT</td><td className="py-2 pr-4">Payment processing for our subscriptions</td><td className="py-2">Israel</td></tr>
                   <tr><td className="py-2 pr-4">Telnyx</td><td className="py-2 pr-4">Phone numbers for your account&rsquo;s WhatsApp number, including the verification call or text, and, where a country&rsquo;s phone rules require it, checking your business documents</td><td className="py-2">United States (Telnyx LLC, Austin, Texas); primary processing facilities in the United States</td></tr>
                 </tbody>
               </table>
