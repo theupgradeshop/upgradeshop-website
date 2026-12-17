@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { SESClient, SendEmailCommand } from "@aws-sdk/client-ses";
+import { clientIp } from "@/lib/client-ip";
 
 // Initialize AWS SES Client
 const sesClient = new SESClient({
@@ -10,10 +11,47 @@ const sesClient = new SESClient({
   },
 });
 
+// Simple in-memory rate limiting (5 messages per IP per 10 minutes), as on the waitlist route
+const RATE_LIMIT_WINDOW = 10 * 60 * 1000;
+const RATE_LIMIT_MAX = 5;
+const ipRequests = new Map<string, number[]>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  const recent = (ipRequests.get(ip) || []).filter((t) => now - t < RATE_LIMIT_WINDOW);
+  if (recent.length >= RATE_LIMIT_MAX) return true;
+  recent.push(now);
+  ipRequests.set(ip, recent);
+  return false;
+}
+
+function text(value: unknown, maxLength: number): string {
+  return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
+}
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export async function POST(request: Request) {
   try {
+    if (isRateLimited(clientIp(request))) {
+      return NextResponse.json(
+        { error: "Too many requests. Please try again later." },
+        { status: 429 }
+      );
+    }
+
     const body = await request.json();
-    const { name, email, phone, message } = body;
+    const name = text(body?.name, 120).replace(/\s+/g, " "); // one line: it goes into the subject
+    const email = text(body?.email, 254);
+    const phone = text(body?.phone, 40);
+    const message = text(body?.message, 10000);
 
     // Validate required fields
     if (!name || !email || !message) {
@@ -62,17 +100,17 @@ export async function POST(request: Request) {
   <div class="container">
     <h2>New Contact Form Submission</h2>
     <div class="info-row">
-      <span class="label">Name:</span> ${name}
+      <span class="label">Name:</span> ${escapeHtml(name)}
     </div>
     <div class="info-row">
-      <span class="label">Email:</span> <a href="mailto:${email}">${email}</a>
+      <span class="label">Email:</span> <a href="mailto:${encodeURIComponent(email)}">${escapeHtml(email)}</a>
     </div>
     <div class="info-row">
-      <span class="label">Phone:</span> ${phone || "Not provided"}
+      <span class="label">Phone:</span> ${escapeHtml(phone) || "Not provided"}
     </div>
     <div class="message-box">
       <h3>Message:</h3>
-      <p>${message.replace(/\n/g, "<br>")}</p>
+      <p>${escapeHtml(message).replace(/\n/g, "<br>")}</p>
     </div>
     <hr>
     <p style="color: #888; font-size: 12px;">
