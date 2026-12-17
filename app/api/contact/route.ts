@@ -32,16 +32,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Log the submission
-    console.log("Contact form submission received:");
-    console.log({
-      name,
-      email,
-      phone: phone || "Not provided",
-      message,
-      timestamp: new Date().toISOString(),
-    });
-
     // Send email via AWS SES
     const emailParams = {
       Source: process.env.SMTP_FROM || "noreply@example.com",
