@@ -275,6 +275,12 @@ export default function PrivacyPage() {
               <a href="https://developers.google.com/terms/api-services-user-data-policy" className="underline" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
               In practice: we use Google user data only to provide and improve the features you connected it for, we do not transfer it to others except as needed to provide those features, to comply with the law, or as part of a merger or sale with notice to you, we never use it for advertising, and no person at The Upgrade Shop reads it unless you ask us to, it is needed for security or the law, or it has been aggregated and anonymised for running the service.
             </p>
+            <h3 className="font-display text-xl font-semibold text-foreground mb-3 mt-6">
+              6.1 Other Services You Connect
+            </h3>
+            <p className="leading-relaxed">
+              You can connect other services to your account, such as Zoom for online meetings, Bing Webmaster Tools, or your ERP system. For each one we store the connection details and access only what the feature you use needs. You can disconnect them at any time, and their own terms and privacy policies apply to what they do with your data.
+            </p>
           </section>
 
           {/* 7 */}
