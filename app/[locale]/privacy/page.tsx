@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-foreground/60 mb-2">Effective date: October 19, 2026</p>
-        <p className="text-foreground/60 mb-12">Last updated: December 15, 2026</p>
+        <p className="text-foreground/60 mb-12">Last updated: December 19, 2026</p>
 
         <div className="space-y-12 text-foreground/80">
 
@@ -476,6 +476,8 @@ export default function PrivacyPage() {
                   <tr><td className="py-2 pr-4">Anthropic</td><td className="py-2 pr-4">AI models for the assistants and dashboard AI features, and for scoring open answers and photos on AI-scored forms (Forms Pro)</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">OpenAI</td><td className="py-2 pr-4">AI models (fallback, classification, memory embeddings)</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">DeepSeek</td><td className="py-2 pr-4">AI models for background tasks (classification, extraction, contact summaries, translation). You can ask us to stop using it on your account (Section 8)</td><td className="py-2">China</td></tr>
+                  <tr><td className="py-2 pr-4">TypeSafe</td><td className="py-2 pr-4">An AI model that sorts and checks short texts, and writes none: for example recognising a message in which someone asks to stop receiving messages, and choosing which tool should handle a request</td><td className="py-2">United States</td></tr>
+                  <tr><td className="py-2 pr-4">Perplexity</td><td className="py-2 pr-4">Web search for your AI assistant when you or your team ask for something that needs the web, and the check of what AI chats answer about the topics you choose</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">Reoon Email Verifier</td><td className="py-2 pr-4">Checking that the email addresses on your contact list are valid before your first email campaign, only when you confirm it in the pre-send check</td><td className="py-2">Bangladesh (company and team); data stored and processed in the European Union</td></tr>
                   <tr><td className="py-2 pr-4">Google (Gemini)</td><td className="py-2 pr-4">AI models for document extraction, logo analysis, images, short labels</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">Amazon Web Services (SES)</td><td className="py-2 pr-4">Email sending, and receiving and forwarding mail sent to your domain (SES, S3)</td><td className="py-2">EU region</td></tr>
@@ -484,6 +486,7 @@ export default function PrivacyPage() {
                   <tr><td className="py-2 pr-4">Gumlet</td><td className="py-2 pr-4">Course video hosting (existing courses)</td><td className="py-2">India</td></tr>
                   <tr><td className="py-2 pr-4">ElevenLabs</td><td className="py-2 pr-4">AI dubbing of course videos</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">SUMIT</td><td className="py-2 pr-4">Payment processing for our subscriptions</td><td className="py-2">Israel</td></tr>
+                  <tr><td className="py-2 pr-4">Google Maps Platform</td><td className="py-2 pr-4">Finding addresses and planning routes, for accounts that use Dispatch or Tourism</td><td className="py-2">United States</td></tr>
                   <tr><td className="py-2 pr-4">Telnyx</td><td className="py-2 pr-4">Phone numbers for your account&rsquo;s WhatsApp number, including the verification call or text, and, where a country&rsquo;s phone rules require it, checking your business documents</td><td className="py-2">United States (Telnyx LLC, Austin, Texas); primary processing facilities in the United States</td></tr>
                 </tbody>
               </table>
@@ -492,7 +495,7 @@ export default function PrivacyPage() {
               We give customers 30 days&rsquo; notice by email before we add a sub-processor or replace one.
             </p>
             <p className="leading-relaxed mb-4">
-              The services you connect yourself (Google services, Meta, WhatsApp, Facebook and Instagram, your own payment gateways, and Google Maps for Dispatch) are your own providers, described in Sections 4 to 7 and 10. They are not our sub-processors.
+              The services you connect yourself (Google services, Meta, WhatsApp, Facebook and Instagram, and your own payment gateways) are your own providers, described in Sections 4 to 7. They are not our sub-processors.
             </p>
             <p className="leading-relaxed">
               We also share data when required by law, court order, or governmental authority, and in connection with a merger, acquisition, or sale of assets (in which case we will notify you).
